@@ -1,0 +1,94 @@
+{
+  "releasedHeadlines": [
+    {
+      "id": "headline-seed-1",
+      "type": "headline",
+      "title": "Naira Appreciates To 1,480 Per Dollar In Parallel Market After CBN Intervention",
+      "body": "In a decisive moves to stabilize the nation's currency, the Central Bank of Nigeria has injected additional liquidity into the foreign exchange market. Observers report strong improvements in retail exchange rates across commercial hubs in Lagos and Abuja, raising hopes for sustained inflationary relief.",
+      "category": "Business",
+      "sourceLabel": "Premium Times",
+      "sourceLink": "https://www.premiumtimesng.com/news/top-news/701235-naira-gains-strength-parallel-market.html",
+      "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&q=80&w=800",
+      "authorId": "system-rss-premium-times",
+      "authorName": "Premium Times",
+      "createdAt": "2026-06-12T04:30:00Z",
+      "votes": { "up": [], "down": [] },
+      "score": 0,
+      "flags": [],
+      "commentsCount": 0,
+      "guid": "guid-seed-1",
+      "readTime": "3 min read"
+    },
+    {
+      "id": "headline-seed-2",
+      "type": "headline",
+      "title": "Super Eagles Step Up Training in Abidjan Ahead of Crucial Nations Cup Qualifier Match",
+      "body": "The Nigerian national football squad has conducted intense tactics drills in Abidjan ahead of their critical match. Coach Augustine Eguavoen expressed strong optimism in the squad's physical preparedness and high moral cohesion following yesterday's closed camp training session.",
+      "category": "Sports",
+      "sourceLabel": "Vanguard",
+      "sourceLink": "https://www.vanguardngr.com/2026/06/super-eagles-step-up-training-in-abidjan-qualifier/",
+      "image": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&q=80&w=800",
+      "authorId": "system-rss-vanguard",
+      "authorName": "Vanguard",
+      "createdAt": "2026-06-12T03:15:00Z",
+      "votes": { "up": [], "down": [] },
+      "score": 0,
+      "flags": [],
+      "commentsCount": 0,
+      "guid": "guid-seed-2",
+      "readTime": "2 min read"
+    }
+  ],
+  "ingestedQueue": [
+    {
+      "id": "headline-queue-1",
+      "type": "headline",
+      "title": "Federal Government to Launch New Tech Hub in Yaba to Support Young Developers",
+      "body": "The Ministry of Communications and Digital Economy is finalizing arrangements to unveil an elegant innovation workspace in Yaba, Lagos. The initiative aims to offer high-speed internet connectivity, mentorship networks, and initial grant support to promising indigenous tech startups.",
+      "category": "Technology",
+      "sourceLabel": "Punch",
+      "sourceLink": "https://punchng.com/technology/fg-to-launch-new-tech-hub-yaba/",
+      "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=800",
+      "authorId": "system-rss-punch",
+      "authorName": "Punch",
+      "createdAt": "2026-06-12T05:00:00Z",
+      "votes": { "up": [], "down": [] },
+      "score": 0,
+      "flags": [],
+      "commentsCount": 0,
+      "guid": "guid-queue-1",
+      "readTime": "3 min read"
+    }
+  ],
+  "dedupeLinkGuids": [
+    "guid-seed-1",
+    "guid-seed-2",
+    "guid-queue-1"
+  ],
+  "sourceHealth": {
+    "Vanguard": {
+      "lastPolled": "2026-06-12T05:00:00.000Z",
+      "status": "ok",
+      "error": null,
+      "count": 1
+    },
+    "Punch": {
+      "lastPolled": "2026-06-12T05:01:00.000Z",
+      "status": "ok",
+      "error": null,
+      "count": 1
+    },
+    "The Guardian Nigeria": {
+      "lastPolled": "2026-06-12T05:02:00.000Z",
+      "status": "ok",
+      "error": null,
+      "count": 0
+    },
+    "Premium Times": {
+      "lastPolled": "2026-06-12T05:03:00.000Z",
+      "status": "ok",
+      "error": null,
+      "count": 1
+    }
+  }
+}

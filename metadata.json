@@ -1,0 +1,6 @@
+{
+  "name": "Public Square",
+  "description": "An exquisite mobile-first anonymous platform with Gists and Community News feeds. No registration required — visitors participate via randomized device-based Anon identifiers with robust flagging and live admin controls.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
